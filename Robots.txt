@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cozy-meerkat-963868.netlify.app/sitemap.xml
